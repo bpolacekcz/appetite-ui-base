@@ -26,6 +26,7 @@ Built with Expo SDK 58.
 - `appetite-ui/icons/`: 34 icons from the kit's Lucide set.
 - `App.tsx`: one screen with every component, a dark mode switch and a platform switch.
 - `AGENTS.md`: rules for Claude Code, Cursor and other coding agents working in this repository.
+- `DESIGN.md`: the Appetite UI design system in Google's [DESIGN.md format](https://github.com/google-labs-code/design.md), for any coding agent: color roles in light and dark, text styles, spacing, radii, motion, the core controls by token reference and the rules for what adapts on iOS and Android. It is written from the full kit's token source, so it names more roles than the components here read; the same file is at [appetiteui.com/design.md](https://appetiteui.com/design.md). MIT, like the rest of this repository.
 
 Component names and props follow the Figma file: a variant in Figma is a prop in code (`Button` with `type`, `variant` and `size`).
 
