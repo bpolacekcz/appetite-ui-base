@@ -23,7 +23,7 @@ Built with Expo SDK 58.
 
 - `appetite-ui/core/`: the theme provider, light and dark mode, the iOS and Material conventions behind one `platform` prop, text styles, haptics and the Inter faces (SIL Open Font License). The brand is fixed to Appetite UI's: a rebrand in one theme file is part of [Appetite UI Code](https://appetiteui.com/code).
 - `appetite-ui/tokens/`: 178 of the 589 tokens of Appetite UI 2.5, the ones these components and the theme read.
-- `appetite-ui/icons/`: 34 icons from the kit's Lucide set.
+- `appetite-ui/icons/`: 34 icons from the kit's [Lucide](https://lucide.dev) set, with the Lucide license next to them.
 - `App.tsx`: one screen with every component, a dark mode switch and a platform switch.
 - `AGENTS.md`: rules for Claude Code, Cursor and other coding agents working in this repository.
 - `DESIGN.md`: the Appetite UI design system in Google's [DESIGN.md format](https://github.com/google-labs-code/design.md), for any coding agent: color roles in light and dark, text styles, spacing, radii, motion, the core controls by token reference and the rules for what adapts on iOS and Android. It is written from the full kit's token source, so it names more roles than the components here read; the same file is at [appetiteui.com/design.md](https://appetiteui.com/design.md). MIT, like the rest of this repository.
@@ -58,6 +58,6 @@ See it at [appetiteui.com/code](https://appetiteui.com/code).
 
 ## License
 
-MIT for the code in this repository (`LICENSE`). The Inter fonts keep the SIL Open Font License 1.1. The paid Appetite UI Code license does not apply to this repository.
+MIT for the code in this repository (`LICENSE`). The Inter fonts keep the SIL Open Font License 1.1. The Lucide icons keep the ISC License (`appetite-ui/icons/LICENSE-LUCIDE.txt`). The paid Appetite UI Code license does not apply to this repository.
 
 Questions go straight to Bob Poláček at hi@appetiteui.com.

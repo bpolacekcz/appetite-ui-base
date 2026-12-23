@@ -23,3 +23,8 @@ SOFTWARE.
 The Inter font files in appetite-ui/core/assets/fonts/ are not covered by this
 license. They are licensed under the SIL Open Font License 1.1, whose texts are
 next to them (OFL.txt, OFL-Inter-3.19.txt).
+
+The icons in appetite-ui/icons/ come from Lucide and are not covered by this
+license. They are licensed under the ISC License, some of them under the MIT
+License of the Feather project. Both texts are next to them
+(LICENSE-LUCIDE.txt).
